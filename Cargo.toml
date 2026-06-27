@@ -1,0 +1,18 @@
+[package]
+name = "patch-box"
+version = "0.1.0"
+edition = "2024"
+description = "hojeong.im test tui"
+authors = ["hojeong im <imhojeong@github.com>"]
+license = "MIT"
+
+[dependencies]
+color-eyre = "0.6.3"
+crossterm= "0.29.0"
+ratatui = "0.30.2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
